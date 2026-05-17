@@ -1,0 +1,2 @@
+# Tiket
+leer tiket supermercado
